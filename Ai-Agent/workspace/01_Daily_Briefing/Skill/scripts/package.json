@@ -1,0 +1,11 @@
+{
+  "name": "miso-email-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "미소 이메일 스킬용 스크립트 (메일 읽기 전용 조회, 노션 기록)",
+  "dependencies": {
+    "imapflow": "*",
+    "mailparser": "*",
+    "nodemailer": "^10.6.10"
+  }
+}

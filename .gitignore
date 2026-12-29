@@ -1,0 +1,49 @@
+# 환경변수·인증 파일 폴더 (메일 계정·비밀번호, API 키, 클라이언트 시크릿 등 민감 정보)
+Ai-Agent/config/
+
+# 스크립트 라이브러리 폴더
+node_modules/
+
+# 미소 스크립트 임시 파일·실행 로그 (메일 내용 포함)
+Ai-Agent/workspace/01_Daily_Briefing/Skill/scripts/tmp/
+Ai-Agent/workspace/01_Daily_Briefing/Skill/scripts/logs/
+
+# config 폴더 밖의 환경변수 파일 (예시 파일은 허용)
+*.env
+.env.*
+!.env.example
+
+# 개인 설정
+.claude/settings.local.json
+
+# 메일 처리 기록
+Ai-Agent/workspace/01_Daily_Briefing/Skill/scripts/state/
+
+# 개인정보가 담길 수 있는 업무 자료 (파일은 제외, 폴더 구조는 .gitkeep으로 유지)
+Ai-Agent/workspace/02_Image/**
+Ai-Agent/workspace/03_Reports/**
+Ai-Agent/workspace/05_Accounting/**
+Ai-Agent/workspace/06_Kakao/**
+!Ai-Agent/workspace/02_Image/**/
+!Ai-Agent/workspace/02_Image/**/.gitkeep
+!Ai-Agent/workspace/03_Reports/**/
+!Ai-Agent/workspace/03_Reports/**/.gitkeep
+!Ai-Agent/workspace/05_Accounting/**/
+!Ai-Agent/workspace/05_Accounting/**/.gitkeep
+!Ai-Agent/workspace/06_Kakao/**/
+!Ai-Agent/workspace/06_Kakao/**/.gitkeep
+
+# 빌드 결과물
+dist/
+
+# 로그
+*.log
+
+# 파이썬 가상환경·캐시
+.venv/
+__pycache__/
+
+# 운영체제·편집기 파일
+Thumbs.db
+.DS_Store
+.vscode/

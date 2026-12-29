@@ -1,0 +1,24 @@
+# -*- coding: utf-8 -*-
+# ai_web 설치 안내 (2026-12-29 기준)
+#
+# 이 프로젝트에는 아직 파이썬 코드가 없어 설치할 파이썬 패키지가 없습니다.
+# 파이썬 패키지를 쓰게 되면 맨 아래에 "패키지명==버전" 형식으로 한 줄씩 추가합니다.
+#
+# 실제 라이브러리는 Node.js 패키지이며, 각 폴더에서 "npm ci"로 설치합니다.
+# 정확한 버전의 기준은 각 폴더의 package.json과 package-lock.json입니다.
+# (확인한 환경: Node.js 26.15.0, npm 11.21.3)
+#
+# 1) 메일·노션 스크립트
+#    cd Ai-Agent/workspace/01_Daily_Briefing/Skill/scripts
+#    npm ci
+#    주요 패키지: imapflow, mailparser, nodemailer
+#
+# 2) React 템플릿
+#    cd lecture1/_template_settings
+#    npm ci
+#    주요 패키지: react, @mui/material, react-router-dom, vite
+#
+# 3) 설정 파일 (깃에 올라가지 않으므로 직접 만들어야 함)
+#    Ai-Agent/config/ : email.env, calendar.env, weather.env, briefing.env
+
+# --- 파이썬 패키지 ---
