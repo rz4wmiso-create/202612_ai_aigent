@@ -20,12 +20,9 @@ Ai-Agent/workspace/01_Daily_Briefing/Skill/scripts/logs/
 Ai-Agent/workspace/01_Daily_Briefing/Skill/scripts/state/
 
 # 개인정보가 담길 수 있는 업무 자료 (파일은 제외, 폴더 구조는 .gitkeep으로 유지)
-Ai-Agent/workspace/02_Image/**
 Ai-Agent/workspace/03_Reports/**
 Ai-Agent/workspace/05_Accounting/**
 Ai-Agent/workspace/06_Kakao/**
-!Ai-Agent/workspace/02_Image/**/
-!Ai-Agent/workspace/02_Image/**/.gitkeep
 !Ai-Agent/workspace/03_Reports/**/
 !Ai-Agent/workspace/03_Reports/**/.gitkeep
 !Ai-Agent/workspace/05_Accounting/**/
